@@ -291,6 +291,10 @@ every English string it actually shows that the catalog lacks.
 Design notes (why the safety, daily, refresh, command and translation features work the way
 they do, and what was left out on purpose): `docs/design-notes.md`.
 
+## Contributing
+
+Contributions are welcome. Open pull requests against `main`. Before submitting, run `cargo test` and describe the change and any manual checks in the pull request.
+
 ## License
 
 MIT. See `LICENSE`.
